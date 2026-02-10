@@ -1,0 +1,44 @@
+.card{
+    background-color: black;
+    border-radius: 6px;
+    color: white;
+    padding: 1rem;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.card:hover{
+   transform: scale(1.02);
+}
+
+.card .card-text h2{
+    text-align: center;
+    font-size: 2.5rem;
+}
+
+.card .card-text h2{
+    text-align: center;
+    font-size: 2.5rem;
+}
+
+.card .card-text p{
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+.card-img{
+   display: flex;
+   justify-content: center;
+}
+
+.card img{
+   width : 8rem;
+   height : 8rem;
+   border-radius: 50%;
+   object-fit: cover;  
+}
+
+.card-btn{
+    display: flex;
+    justify-content: center;
+}

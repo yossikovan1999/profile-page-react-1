@@ -1,0 +1,21 @@
+
+.card-btn button{
+    font-size: 1.5rem;
+    border: 3px white solid;
+    padding : 0.6rem 2.2rem;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.color-friend{
+    background-color: #0071e3;
+}
+
+.color-teacher{
+    background-color: #DE1262;
+}
+
+.color-student{
+    background-color: #10284C;
+}
